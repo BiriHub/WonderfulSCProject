@@ -1,0 +1,12 @@
+.venv/*
+artifacts/*
+data/*
+!data/raw
+**/__pycache__/**
+target/*
+/Cargo.toml
+/Cargo.lock
+/tests/
+/src/
+/README.md
+/Istruzioni.md
