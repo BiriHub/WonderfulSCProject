@@ -1,0 +1,11 @@
+[package]
+name = "classifier_rust"
+version = "0.1.0"
+edition = "2024"
+default-run = "classifier_rust"
+
+[dependencies]
+burn = { version = "~0.22", features = ["train", "vision", "wgpu"] }
+flate2 = "1.1.11"
+base64 = "0.23.1"
+image = "0.25.10"
